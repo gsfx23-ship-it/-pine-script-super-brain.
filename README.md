@@ -62,3 +62,37 @@ Nenhum código deve ser considerado pronto apenas porque compila. É necessário
 ## Limites importantes
 
 Este repositório é uma base de conhecimento externa e versionada. Ele não altera permanentemente os pesos do modelo. Seu conteúdo deve ser consultado e aplicado como referência durante cada tarefa. A qualidade depende da atualização, rastreabilidade e validação das fontes.
+
+
+## Documentos principais adicionados
+
+- [Índice da documentação oficial](01_OFFICIAL_DOCUMENTATION/INDEX.md)
+- [Compatibilidade Pine v6](01_OFFICIAL_DOCUMENTATION/PINE_V6_COMPATIBILITY.md)
+- [Engenharia da linguagem](02_PROGRAMMING_ENGINEERING/CORE_LANGUAGE.md)
+- [Execução e estado](02_PROGRAMMING_ENGINEERING/EXECUTION_AND_STATE.md)
+- [MTF e repainting](02_PROGRAMMING_ENGINEERING/MTF_AND_REPAINTING.md)
+- [Fundamentos quantitativos](03_MATHEMATICAL_LIBRARY/QUANT_FOUNDATIONS.md)
+- [Validação estatística](03_MATHEMATICAL_LIBRARY/VALIDATION_STATISTICS.md)
+- [Qualidade dos dados de mercado](04_MARKET_INTELLIGENCE/MARKET_DATA_PRINCIPLES.md)
+- [Forex](05_MARKET_SPECIALIZATION/FOREX.md)
+- [Futuros](05_MARKET_SPECIALIZATION/FUTURES.md)
+- [Engenharia de indicadores](06_INDICATOR_ENGINEERING/INDICATOR_SPEC_TEMPLATE.md)
+- [Engenharia de estratégias](06_INDICATOR_ENGINEERING/STRATEGY_ENGINEERING.md)
+- [Engenharia de alertas](06_INDICATOR_ENGINEERING/ALERT_DESIGN.md)
+- [Checklist de QA](07_TESTING_AND_VALIDATION/QA_CHECKLIST.md)
+- [Matriz de testes](07_TESTING_AND_VALIDATION/TEST_MATRIX.md)
+- [Registro de pesquisa](09_RESEARCH_LIBRARY/RESEARCH_REGISTER.md)
+- [Prompt Mestre](00_CORE_BRAIN/MASTER_PROMPT.md)
+
+## Estado atualizado
+
+- [x] Fundação e governança.
+- [x] Primeira base de documentação Pine v6.
+- [x] Engenharia de linguagem, execução, estado e MTF.
+- [x] Fundamentos quantitativos e validação estatística.
+- [x] Especialização inicial Forex e futuros.
+- [x] Estratégias, alertas, QA e matriz de testes.
+- [x] Prompt Mestre criado.
+- [ ] Revisão periódica das fontes e expansão aprofundada por tópico.
+- [ ] Compilação e testes de scripts no Pine Editor quando houver demanda e ambiente de validação.
+
